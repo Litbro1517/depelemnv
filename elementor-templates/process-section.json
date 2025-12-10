@@ -1,0 +1,302 @@
+{
+  "title": "Coin Carrière - Process Section",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "process-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {"unit": "rem", "top": "5", "right": "0", "bottom": "5", "left": "0"},
+        "background_background": "classic",
+        "background_color": "#F8FAFC"
+      },
+      "elements": [
+        {
+          "id": "process-inner",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "center"
+          },
+          "elements": [
+            {
+              "id": "process-badge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<span class=\"cc-badge cc-badge-accent\">المنهجية</span>",
+                "align": "center"
+              }
+            },
+            {
+              "id": "process-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "خطوات بسيطة للحصول على استشارتك المجانية",
+                "align": "center",
+                "title_color": "#0A354A",
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_size": {"unit": "rem", "size": 2.5},
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "process-description",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "عملية سهلة ومباشرة للحصول على استشارة مهنية من خبير معتمد في التسويق السياحي.",
+                "align": "center",
+                "_element_width": "80"
+              }
+            },
+            {
+              "id": "process-timeline",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "center",
+                "flex_gap": {"unit": "rem", "size": 2},
+                "margin": {"unit": "rem", "top": "4"}
+              },
+              "elements": [
+                {
+                  "id": "process-step-1",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "px", "size": 200},
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "padding": {"unit": "rem", "top": "1", "right": "1", "bottom": "1", "left": "1"}
+                  },
+                  "elements": [
+                    {
+                      "id": "step-circle-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<div style=\"width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #DCFE11, #C7E90F); display: flex; align-items: center; justify-content: center; font-family: Cairo; font-weight: 700; font-size: 1.5rem; color: #0A354A; margin: 0 auto 1rem;\">1</div>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "step-title-1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "سجّل طلبك",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#0A354A",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.125},
+                        "typography_font_weight": "600"
+                      }
+                    },
+                    {
+                      "id": "step-text-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center; font-size: 0.875rem;\">املأ نموذج التسجيل بمعلوماتك الأساسية</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "process-step-2",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "px", "size": 200},
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "padding": {"unit": "rem", "top": "1", "right": "1", "bottom": "1", "left": "1"}
+                  },
+                  "elements": [
+                    {
+                      "id": "step-circle-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<div style=\"width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #DCFE11, #C7E90F); display: flex; align-items: center; justify-content: center; font-family: Cairo; font-weight: 700; font-size: 1.5rem; color: #0A354A; margin: 0 auto 1rem;\">2</div>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "step-title-2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "اختر موعدك",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#0A354A",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.125},
+                        "typography_font_weight": "600"
+                      }
+                    },
+                    {
+                      "id": "step-text-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center; font-size: 0.875rem;\">حدد الوقت المناسب من التقويم المتاح</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "process-step-3",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "px", "size": 200},
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "padding": {"unit": "rem", "top": "1", "right": "1", "bottom": "1", "left": "1"}
+                  },
+                  "elements": [
+                    {
+                      "id": "step-circle-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<div style=\"width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #DCFE11, #C7E90F); display: flex; align-items: center; justify-content: center; font-family: Cairo; font-weight: 700; font-size: 1.5rem; color: #0A354A; margin: 0 auto 1rem;\">3</div>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "step-title-3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "احصل على التأكيد",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#0A354A",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.125},
+                        "typography_font_weight": "600"
+                      }
+                    },
+                    {
+                      "id": "step-text-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center; font-size: 0.875rem;\">ستصلك رسالة تأكيد بالبريد الإلكتروني</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "process-step-4",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "px", "size": 200},
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "padding": {"unit": "rem", "top": "1", "right": "1", "bottom": "1", "left": "1"}
+                  },
+                  "elements": [
+                    {
+                      "id": "step-circle-4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<div style=\"width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #DCFE11, #C7E90F); display: flex; align-items: center; justify-content: center; font-family: Cairo; font-weight: 700; font-size: 1.5rem; color: #0A354A; margin: 0 auto 1rem;\">4</div>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "step-title-4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "انضم للقاء",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#0A354A",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.125},
+                        "typography_font_weight": "600"
+                      }
+                    },
+                    {
+                      "id": "step-text-4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center; font-size: 0.875rem;\">انضم عبر الرابط المرسل في الموعد المحدد</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "process-step-5",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "px", "size": 200},
+                    "flex_direction": "column",
+                    "flex_align_items": "center",
+                    "padding": {"unit": "rem", "top": "1", "right": "1", "bottom": "1", "left": "1"}
+                  },
+                  "elements": [
+                    {
+                      "id": "step-circle-5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<div style=\"width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #DCFE11, #C7E90F); display: flex; align-items: center; justify-content: center; font-family: Cairo; font-weight: 700; font-size: 1.5rem; color: #0A354A; margin: 0 auto 1rem;\">5</div>",
+                        "align": "center"
+                      }
+                    },
+                    {
+                      "id": "step-title-5",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "احصل على خطتك",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#0A354A",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.125},
+                        "typography_font_weight": "600"
+                      }
+                    },
+                    {
+                      "id": "step-text-5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center; font-size: 0.875rem;\">ستحصل على خطة عمل مفصلة وقابلة للتنفيذ</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

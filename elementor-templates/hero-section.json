@@ -1,0 +1,270 @@
+{
+  "title": "Hero Section - Coin Carrière",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "hero-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "min_height": {"unit": "vh", "size": 100},
+        "background_background": "gradient",
+        "background_color": "#0A354A",
+        "background_color_b": "#071E29",
+        "background_gradient_type": "linear",
+        "background_gradient_angle": {"unit": "deg", "size": 135},
+        "flex_align_items": "center",
+        "flex_justify_content": "center",
+        "padding": {"unit": "rem", "top": "8", "right": "2", "bottom": "4", "left": "2"},
+        "position": "relative"
+      },
+      "elements": [
+        {
+          "id": "hero-bg-overlay",
+          "elType": "container",
+          "settings": {
+            "position": "absolute",
+            "width": {"unit": "%", "size": 100},
+            "height": {"unit": "%", "size": 100},
+            "background_background": "classic",
+            "background_image": {"url": "assets/images/hero-bg.jpg"},
+            "background_size": "cover",
+            "background_position": "center",
+            "_element_custom_css": "opacity: 0.15;"
+          },
+          "elements": []
+        },
+        {
+          "id": "hero-content",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "text_align": "center",
+            "z_index": 10
+          },
+          "elements": [
+            {
+              "id": "hero-badge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<span style='display: inline-flex; padding: 0.5rem 1.25rem; border-radius: 9999px; background: linear-gradient(135deg, rgba(220, 254, 17, 0.15), rgba(220, 254, 17, 0.25)); color: #DCFE11; border: 1px solid rgba(220, 254, 17, 0.3); font-family: Cairo; font-weight: 600; font-size: 0.875rem;'>خبراء التسويق السياحي</span>",
+                "_dynamic": {
+                  "editor": {"settings": {"key": "hero_badge"}}
+                }
+              }
+            },
+            {
+              "id": "hero-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "اجعل وكالتك السياحية <span style='color: #DCFE11;'>الوجهة الأولى</span> للمسافرين",
+                "header_size": "h1",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_weight": "700",
+                "typography_font_size": {"unit": "rem", "size": 3.5},
+                "typography_line_height": {"unit": "em", "size": 1.2},
+                "_dynamic": {
+                  "title": {"settings": {"key": "hero_title"}}
+                }
+              }
+            },
+            {
+              "id": "hero-subtitle",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='font-size: 1.25rem; color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto 2.5rem; line-height: 1.8;'>نساعد وكالات السفر على جذب العملاء المثاليين وزيادة الحجوزات من خلال استراتيجيات تسويق رقمي متخصصة في قطاع السياحة.</p>",
+                "_dynamic": {
+                  "editor": {"settings": {"key": "hero_subtitle"}}
+                }
+              }
+            },
+            {
+              "id": "hero-buttons",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "row",
+                "flex_gap": {"unit": "rem", "size": 1},
+                "flex_wrap": "wrap",
+                "flex_justify_content": "center"
+              },
+              "elements": [
+                {
+                  "id": "cta-primary",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "احجز لقاءك المجاني",
+                    "link": {"url": "#contact"},
+                    "background_color": "#DCFE11",
+                    "button_text_color": "#0A354A",
+                    "border_radius": {"unit": "px", "size": 12},
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "700",
+                    "button_box_shadow_box_shadow_type": "yes",
+                    "button_box_shadow_box_shadow": {"horizontal": 0, "vertical": 0, "blur": 40, "spread": 0, "color": "rgba(220, 254, 17, 0.4)"}
+                  }
+                },
+                {
+                  "id": "cta-secondary",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "شاهد قصتنا",
+                    "link": {"url": "#video"},
+                    "background_color": "transparent",
+                    "button_text_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 2},
+                    "border_color": "rgba(255,255,255,0.4)",
+                    "border_radius": {"unit": "px", "size": 12}
+                  }
+                }
+              ]
+            },
+            {
+              "id": "hero-stats",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "row",
+                "flex_gap": {"unit": "rem", "size": 1.5},
+                "margin": {"unit": "rem", "top": "4", "right": "0", "bottom": "0", "left": "0"},
+                "flex_wrap": "wrap",
+                "flex_justify_content": "center"
+              },
+              "elements": [
+                {
+                  "id": "stat-1",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "padding": {"unit": "rem", "top": "1.5", "right": "1.5", "bottom": "1.5", "left": "1.5"},
+                    "text_align": "center",
+                    "min_width": {"unit": "px", "size": 180}
+                  },
+                  "elements": [
+                    {
+                      "id": "stat-1-value",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "+150",
+                        "header_size": "h3",
+                        "title_color": "#DCFE11",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cairo",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {"unit": "rem", "size": 2}
+                      }
+                    },
+                    {
+                      "id": "stat-1-label",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='font-size: 0.875rem; color: rgba(255,255,255,0.7);'>وكالة سفر نجحنا في تطويرها</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "stat-2",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "padding": {"unit": "rem", "top": "1.5", "right": "1.5", "bottom": "1.5", "left": "1.5"},
+                    "text_align": "center",
+                    "min_width": {"unit": "px", "size": 180}
+                  },
+                  "elements": [
+                    {
+                      "id": "stat-2-value",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "+300%",
+                        "header_size": "h3",
+                        "title_color": "#DCFE11",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cairo",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {"unit": "rem", "size": 2}
+                      }
+                    },
+                    {
+                      "id": "stat-2-label",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='font-size: 0.875rem; color: rgba(255,255,255,0.7);'>متوسط زيادة الحجوزات</p>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "stat-3",
+                  "elType": "container",
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "padding": {"unit": "rem", "top": "1.5", "right": "1.5", "bottom": "1.5", "left": "1.5"},
+                    "text_align": "center",
+                    "min_width": {"unit": "px", "size": 180}
+                  },
+                  "elements": [
+                    {
+                      "id": "stat-3-value",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "98%",
+                        "header_size": "h3",
+                        "title_color": "#DCFE11",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cairo",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {"unit": "rem", "size": 2}
+                      }
+                    },
+                    {
+                      "id": "stat-3-label",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='font-size: 0.875rem; color: rgba(255,255,255,0.7);'>نسبة رضا العملاء</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

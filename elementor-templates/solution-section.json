@@ -1,0 +1,306 @@
+{
+  "title": "Coin Carrière - Solution Section",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "solution-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {"unit": "rem", "top": "5", "right": "0", "bottom": "5", "left": "0"},
+        "background_background": "gradient",
+        "background_color": "#0A354A",
+        "background_color_b": "#061E2B",
+        "background_gradient_angle": {"unit": "deg", "size": 135}
+      },
+      "elements": [
+        {
+          "id": "solution-inner",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "column",
+            "flex_align_items": "center"
+          },
+          "elements": [
+            {
+              "id": "solution-badge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<span class=\"cc-badge cc-badge-white\">الحل</span>",
+                "align": "center"
+              }
+            },
+            {
+              "id": "solution-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "لقاء مهني مع خبير معتمد لتحسين أداء حملاتك فورًا",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_size": {"unit": "rem", "size": 2.5},
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "solution-description",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"color: rgba(255,255,255,0.8);\">خلال هذا اللقاء، ستحصل وكالتك على استشارة شاملة ومخصصة لتحسين حملاتك الإعلانية.</p>",
+                "align": "center",
+                "_element_width": "80"
+              }
+            },
+            {
+              "id": "solution-grid",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_gap": {"unit": "rem", "size": 1.5},
+                "margin": {"unit": "rem", "top": "3"}
+              },
+              "elements": [
+                {
+                  "id": "solution-card-1",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "%", "size": 48},
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"}
+                  },
+                  "elements": [
+                    {
+                      "id": "solution-icon-1",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"library": "fa-solid", "value": "fas fa-check-circle"},
+                        "primary_color": "#DCFE11",
+                        "size": {"unit": "px", "size": 24}
+                      }
+                    },
+                    {
+                      "id": "solution-title-1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "تحليل أولي للحملات",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.25},
+                        "typography_font_weight": "700"
+                      }
+                    },
+                    {
+                      "id": "solution-text-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color: rgba(255,255,255,0.7);\">فهم نقاط القوة والضعف في استراتيجياتك الحالية وتحديد فرص التحسين الفوري</p>"
+                      }
+                    },
+                    {
+                      "id": "solution-stat-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #DCFE11; font-size: 1.5rem; font-weight: 700;\">30 دقيقة</span><br><span style=\"color: rgba(255,255,255,0.6); font-size: 0.875rem;\">مدة التحليل الأولي</span>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "solution-card-2",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "%", "size": 48},
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"}
+                  },
+                  "elements": [
+                    {
+                      "id": "solution-icon-2",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"library": "fa-solid", "value": "fas fa-bullseye"},
+                        "primary_color": "#DCFE11",
+                        "size": {"unit": "px", "size": 24}
+                      }
+                    },
+                    {
+                      "id": "solution-title-2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "استراتيجية مخصصة",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.25},
+                        "typography_font_weight": "700"
+                      }
+                    },
+                    {
+                      "id": "solution-text-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color: rgba(255,255,255,0.7);\">خطة عمل واضحة تناسب أهداف وكالتك وميزانيتها المتاحة</p>"
+                      }
+                    },
+                    {
+                      "id": "solution-stat-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #DCFE11; font-size: 1.5rem; font-weight: 700;\">100%</span><br><span style=\"color: rgba(255,255,255,0.6); font-size: 0.875rem;\">تخصيص للاحتياجات</span>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "solution-card-3",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "%", "size": 48},
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"}
+                  },
+                  "elements": [
+                    {
+                      "id": "solution-icon-3",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"library": "fa-solid", "value": "fas fa-tools"},
+                        "primary_color": "#DCFE11",
+                        "size": {"unit": "px", "size": 24}
+                      }
+                    },
+                    {
+                      "id": "solution-title-3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "أدوات عملية",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.25},
+                        "typography_font_weight": "700"
+                      }
+                    },
+                    {
+                      "id": "solution-text-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color: rgba(255,255,255,0.7);\">قوالب وأدوات جاهزة للتطبيق الفوري في حملاتك القادمة</p>"
+                      }
+                    },
+                    {
+                      "id": "solution-stat-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #DCFE11; font-size: 1.5rem; font-weight: 700;\">+15</span><br><span style=\"color: rgba(255,255,255,0.6); font-size: 0.875rem;\">أداة وقالب جاهز</span>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "solution-card-4",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "_element_width": "initial",
+                    "_flex_size": {"unit": "%", "size": 48},
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.1)",
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "size": 1},
+                    "border_color": "rgba(255,255,255,0.15)",
+                    "border_radius": {"unit": "rem", "size": 1},
+                    "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"}
+                  },
+                  "elements": [
+                    {
+                      "id": "solution-icon-4",
+                      "elType": "widget",
+                      "widgetType": "icon",
+                      "settings": {
+                        "selected_icon": {"library": "fa-solid", "value": "fas fa-headset"},
+                        "primary_color": "#DCFE11",
+                        "size": {"unit": "px", "size": 24}
+                      }
+                    },
+                    {
+                      "id": "solution-title-4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "متابعة مستمرة",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_font_family": "Cairo",
+                        "typography_font_size": {"unit": "rem", "size": 1.25},
+                        "typography_font_weight": "700"
+                      }
+                    },
+                    {
+                      "id": "solution-text-4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color: rgba(255,255,255,0.7);\">دعم فني ومتابعة للنتائج خلال الفترة القادمة</p>"
+                      }
+                    },
+                    {
+                      "id": "solution-stat-4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<span style=\"color: #DCFE11; font-size: 1.5rem; font-weight: 700;\">30 يوم</span><br><span style=\"color: rgba(255,255,255,0.6); font-size: 0.875rem;\">فترة المتابعة</span>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

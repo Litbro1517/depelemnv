@@ -1,0 +1,202 @@
+{
+  "title": "Contact Section - Book Meeting",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "contact-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "padding": {"unit": "rem", "top": "5", "right": "2", "bottom": "5", "left": "2"},
+        "background_background": "classic",
+        "background_color": "#F1F5F9"
+      },
+      "elements": [
+        {
+          "id": "contact-header",
+          "elType": "container",
+          "settings": {
+            "text_align": "center",
+            "margin": {"unit": "rem", "top": "0", "right": "0", "bottom": "3", "left": "0"}
+          },
+          "elements": [
+            {
+              "id": "contact-badge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<span style='display: inline-flex; padding: 0.5rem 1.25rem; border-radius: 9999px; background: rgba(10, 53, 74, 0.1); color: #0A354A; border: 1px solid rgba(10, 53, 74, 0.2); font-family: Cairo; font-weight: 600; font-size: 0.875rem;'>تواصل معنا</span>"
+              }
+            },
+            {
+              "id": "contact-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "احجز لقاءك الاستشاري المجاني",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#071E29",
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "contact-subtitle",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='color: #64748B; font-size: 1.125rem; max-width: 600px; margin: 0 auto;'>30 دقيقة تغير مسار وكالتك. نستمع لتحدياتك ونقدم لك خطة عمل واضحة.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "contact-wrapper",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {"unit": "rem", "size": 3},
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "contact-form-container",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 55},
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {"unit": "rem", "size": 0.75},
+                "padding": {"unit": "rem", "top": "2.5", "right": "2.5", "bottom": "2.5", "left": "2.5"},
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {"horizontal": 0, "vertical": 4, "blur": 20, "spread": -4, "color": "rgba(10, 53, 74, 0.08)"}
+              },
+              "elements": [
+                {
+                  "id": "contact-form",
+                  "elType": "widget",
+                  "widgetType": "form",
+                  "settings": {
+                    "form_name": "Contact Form",
+                    "form_fields": [
+                      {
+                        "field_type": "text",
+                        "field_label": "الاسم الكامل",
+                        "placeholder": "أدخل اسمك",
+                        "required": "yes",
+                        "width": "100"
+                      },
+                      {
+                        "field_type": "email",
+                        "field_label": "البريد الإلكتروني",
+                        "placeholder": "example@email.com",
+                        "required": "yes",
+                        "width": "50"
+                      },
+                      {
+                        "field_type": "tel",
+                        "field_label": "رقم الهاتف",
+                        "placeholder": "+966 50 000 0000",
+                        "required": "yes",
+                        "width": "50"
+                      },
+                      {
+                        "field_type": "text",
+                        "field_label": "اسم الوكالة",
+                        "placeholder": "اسم وكالة السفر",
+                        "required": "no",
+                        "width": "100"
+                      },
+                      {
+                        "field_type": "textarea",
+                        "field_label": "رسالتك",
+                        "placeholder": "أخبرنا عن وكالتك وأهدافك...",
+                        "required": "no",
+                        "rows": 4,
+                        "width": "100"
+                      }
+                    ],
+                    "button_text": "أرسل طلب اللقاء",
+                    "button_width": "100",
+                    "button_size": "lg",
+                    "button_background_color": "#DCFE11",
+                    "button_text_color": "#0A354A"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "contact-info-container",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 40},
+                "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"}
+              },
+              "elements": [
+                {
+                  "id": "info-title",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "معلومات التواصل",
+                    "header_size": "h3",
+                    "title_color": "#071E29",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "600"
+                  }
+                },
+                {
+                  "id": "info-email",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "selected_icon": {"library": "fa-solid", "value": "fas fa-envelope"},
+                    "title_text": "البريد الإلكتروني",
+                    "description_text": "info@coincarriere.com",
+                    "icon_position": "right",
+                    "primary_color": "#0A354A",
+                    "_dynamic": {
+                      "description_text": {"settings": {"key": "contact_email"}}
+                    }
+                  }
+                },
+                {
+                  "id": "info-phone",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "selected_icon": {"library": "fa-solid", "value": "fas fa-phone"},
+                    "title_text": "الهاتف",
+                    "description_text": "+966 50 123 4567",
+                    "icon_position": "right",
+                    "primary_color": "#0A354A",
+                    "_dynamic": {
+                      "description_text": {"settings": {"key": "contact_phone"}}
+                    }
+                  }
+                },
+                {
+                  "id": "info-hours",
+                  "elType": "widget",
+                  "widgetType": "icon-box",
+                  "settings": {
+                    "selected_icon": {"library": "fa-solid", "value": "fas fa-clock"},
+                    "title_text": "ساعات العمل",
+                    "description_text": "الأحد - الخميس: 9 صباحاً - 6 مساءً",
+                    "icon_position": "right",
+                    "primary_color": "#0A354A"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "title": "Why Section - Challenges",
+  "type": "section",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "why-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "boxed",
+        "padding": {"unit": "rem", "top": "5", "right": "2", "bottom": "5", "left": "2"},
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "why-header",
+          "elType": "container",
+          "settings": {
+            "text_align": "center",
+            "margin": {"unit": "rem", "top": "0", "right": "0", "bottom": "3", "left": "0"}
+          },
+          "elements": [
+            {
+              "id": "why-badge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<span style='display: inline-flex; padding: 0.5rem 1.25rem; border-radius: 9999px; background: rgba(10, 53, 74, 0.1); color: #0A354A; border: 1px solid rgba(10, 53, 74, 0.2); font-family: Cairo; font-weight: 600; font-size: 0.875rem;'>التحديات</span>"
+              }
+            },
+            {
+              "id": "why-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "لماذا تحتاج وكالتك إلى هذا اللقاء؟",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#071E29",
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_weight": "700"
+              }
+            },
+            {
+              "id": "why-subtitle",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='color: #64748B; font-size: 1.125rem; max-width: 600px; margin: 0 auto;'>قطاع السياحة يواجه تحديات متعددة في التسويق الرقمي. تعرف على المشاكل الأساسية التي نساعدك في حلها.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "why-cards-grid",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {"unit": "rem", "size": 2},
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "why-card-1",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 32},
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {"unit": "rem", "size": 0.75},
+                "border_border": "solid",
+                "border_width": {"unit": "px", "size": 1},
+                "border_color": "#E2E8F0",
+                "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"},
+                "text_align": "center",
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {"horizontal": 0, "vertical": 4, "blur": 20, "spread": -4, "color": "rgba(10, 53, 74, 0.08)"}
+              },
+              "elements": [
+                {
+                  "id": "icon-1",
+                  "elType": "widget",
+                  "widgetType": "icon",
+                  "settings": {
+                    "selected_icon": {"library": "fa-solid", "value": "fas fa-wallet"},
+                    "primary_color": "#0A354A",
+                    "size": {"unit": "px", "size": 32}
+                  }
+                },
+                {
+                  "id": "title-1",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "ضياع الميزانيات",
+                    "header_size": "h3",
+                    "title_color": "#071E29",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "600"
+                  }
+                },
+                {
+                  "id": "desc-1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style='color: #64748B;'>إنفاق كبير على الإعلانات دون الحصول على نتائج ملموسة</p>"
+                  }
+                },
+                {
+                  "id": "stat-1",
+                  "elType": "container",
+                  "settings": {
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+                    "border_color": "#E2E8F0",
+                    "padding": {"unit": "rem", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+                    "margin": {"unit": "rem", "top": "1.5", "right": "0", "bottom": "0", "left": "0"}
+                  },
+                  "elements": [
+                    {
+                      "id": "stat-value-1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "+47%",
+                        "header_size": "h3",
+                        "title_color": "#0A354A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cairo",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {"unit": "rem", "size": 1.875}
+                      }
+                    },
+                    {
+                      "id": "stat-label-1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='color: #64748B; font-size: 0.875rem;'>ارتفاع تكاليف الإعلانات الرقمية</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "why-card-2",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 32},
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {"unit": "rem", "size": 0.75},
+                "border_border": "solid",
+                "border_width": {"unit": "px", "size": 1},
+                "border_color": "#E2E8F0",
+                "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"},
+                "text_align": "center",
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {"horizontal": 0, "vertical": 4, "blur": 20, "spread": -4, "color": "rgba(10, 53, 74, 0.08)"}
+              },
+              "elements": [
+                {
+                  "id": "icon-2",
+                  "elType": "widget",
+                  "widgetType": "icon",
+                  "settings": {
+                    "selected_icon": {"library": "fa-solid", "value": "fas fa-bullseye"},
+                    "primary_color": "#0A354A",
+                    "size": {"unit": "px", "size": 32}
+                  }
+                },
+                {
+                  "id": "title-2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "غياب الاستراتيجية",
+                    "header_size": "h3",
+                    "title_color": "#071E29",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "600"
+                  }
+                },
+                {
+                  "id": "desc-2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style='color: #64748B;'>نقص التخطيط المنهجي يؤدي إلى حملات عشوائية وغير مستهدفة</p>"
+                  }
+                },
+                {
+                  "id": "stat-2",
+                  "elType": "container",
+                  "settings": {
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+                    "border_color": "#E2E8F0",
+                    "padding": {"unit": "rem", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+                    "margin": {"unit": "rem", "top": "1.5", "right": "0", "bottom": "0", "left": "0"}
+                  },
+                  "elements": [
+                    {
+                      "id": "stat-value-2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "-38%",
+                        "header_size": "h3",
+                        "title_color": "#0A354A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cairo",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {"unit": "rem", "size": 1.875}
+                      }
+                    },
+                    {
+                      "id": "stat-label-2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='color: #64748B; font-size: 0.875rem;'>انخفاض معدلات التحويل للحملات غير المستهدفة</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "why-card-3",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 32},
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {"unit": "rem", "size": 0.75},
+                "border_border": "solid",
+                "border_width": {"unit": "px", "size": 1},
+                "border_color": "#E2E8F0",
+                "padding": {"unit": "rem", "top": "2", "right": "2", "bottom": "2", "left": "2"},
+                "text_align": "center",
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {"horizontal": 0, "vertical": 4, "blur": 20, "spread": -4, "color": "rgba(10, 53, 74, 0.08)"}
+              },
+              "elements": [
+                {
+                  "id": "icon-3",
+                  "elType": "widget",
+                  "widgetType": "icon",
+                  "settings": {
+                    "selected_icon": {"library": "fa-solid", "value": "fas fa-chart-line"},
+                    "primary_color": "#0A354A",
+                    "size": {"unit": "px", "size": 32}
+                  }
+                },
+                {
+                  "id": "title-3",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "تغيّر سلوك المسافرين",
+                    "header_size": "h3",
+                    "title_color": "#071E29",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "600"
+                  }
+                },
+                {
+                  "id": "desc-3",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style='color: #64748B;'>احتياجات وتوقعات المسافرين في تطور مستمر تتطلب استراتيجيات جديدة</p>"
+                  }
+                },
+                {
+                  "id": "stat-3",
+                  "elType": "container",
+                  "settings": {
+                    "border_border": "solid",
+                    "border_width": {"unit": "px", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+                    "border_color": "#E2E8F0",
+                    "padding": {"unit": "rem", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+                    "margin": {"unit": "rem", "top": "1.5", "right": "0", "bottom": "0", "left": "0"}
+                  },
+                  "elements": [
+                    {
+                      "id": "stat-value-3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "72%",
+                        "header_size": "h3",
+                        "title_color": "#0A354A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cairo",
+                        "typography_font_weight": "700",
+                        "typography_font_size": {"unit": "rem", "size": 1.875}
+                      }
+                    },
+                    {
+                      "id": "stat-label-3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='color: #64748B; font-size: 0.875rem;'>من الوكالات لا تقيس العائد على الاستثمار بدقة</p>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

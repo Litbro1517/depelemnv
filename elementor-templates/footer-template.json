@@ -1,0 +1,153 @@
+{
+  "title": "Coin Carrière Footer",
+  "type": "footer",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "footer-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#071E29",
+        "padding": {"unit": "rem", "top": "4", "right": "0", "bottom": "2", "left": "0"}
+      },
+      "elements": [
+        {
+          "id": "footer-grid",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_gap": {"unit": "rem", "size": 3}
+          },
+          "elements": [
+            {
+              "id": "footer-brand",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 50}
+              },
+              "elements": [
+                {
+                  "id": "footer-logo",
+                  "elType": "widget",
+                  "widgetType": "site-logo",
+                  "settings": {
+                    "width": {"unit": "px", "size": 150}
+                  }
+                },
+                {
+                  "id": "footer-desc",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style='color: rgba(255,255,255,0.7); max-width: 300px;'>نحن شركاء نجاحك في عالم التسويق السياحي الرقمي. نساعد وكالات السفر على النمو والازدهار.</p>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "footer-links-1",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 25}
+              },
+              "elements": [
+                {
+                  "id": "links-title-1",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "روابط سريعة",
+                    "header_size": "h4",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "600"
+                  }
+                },
+                {
+                  "id": "links-list-1",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "settings": {
+                    "icon_list": [
+                      {"text": "الرئيسية", "link": {"url": "#"}},
+                      {"text": "لماذا نحن", "link": {"url": "#why"}},
+                      {"text": "المنهجية", "link": {"url": "#process"}},
+                      {"text": "اتصل بنا", "link": {"url": "#contact"}}
+                    ],
+                    "text_color": "rgba(255,255,255,0.7)",
+                    "text_color_hover": "#DCFE11"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "footer-links-2",
+              "elType": "container",
+              "settings": {
+                "width": {"unit": "%", "size": 25}
+              },
+              "elements": [
+                {
+                  "id": "links-title-2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "الدعم",
+                    "header_size": "h4",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Cairo",
+                    "typography_font_weight": "600"
+                  }
+                },
+                {
+                  "id": "links-list-2",
+                  "elType": "widget",
+                  "widgetType": "icon-list",
+                  "settings": {
+                    "icon_list": [
+                      {"text": "الأسئلة الشائعة", "link": {"url": "#"}},
+                      {"text": "سياسة الخصوصية", "link": {"url": "#"}},
+                      {"text": "الشروط والأحكام", "link": {"url": "#"}}
+                    ],
+                    "text_color": "rgba(255,255,255,0.7)",
+                    "text_color_hover": "#DCFE11"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "footer-bottom",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "padding": {"unit": "rem", "top": "2", "right": "0", "bottom": "0", "left": "0"},
+            "border_border": "solid",
+            "border_width": {"unit": "px", "top": "1", "right": "0", "bottom": "0", "left": "0"},
+            "border_color": "rgba(255,255,255,0.1)",
+            "margin": {"unit": "rem", "top": "3", "right": "0", "bottom": "0", "left": "0"}
+          },
+          "elements": [
+            {
+              "id": "copyright",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='text-align: center; color: rgba(255,255,255,0.5); font-size: 0.875rem;'>© 2024 Coin Carrière. جميع الحقوق محفوظة.</p>",
+                "_element_width": "100"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

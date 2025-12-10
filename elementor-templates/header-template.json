@@ -1,0 +1,82 @@
+{
+  "title": "Coin Carrière Header",
+  "type": "header",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "header-section",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FFFFFFE6",
+        "backdrop_filter_blur": {"unit": "px", "size": 20},
+        "padding": {"unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0"},
+        "position": "fixed",
+        "z_index": 50,
+        "border_border": "solid",
+        "border_width": {"unit": "px", "top": "0", "right": "0", "bottom": "1", "left": "0"},
+        "border_color": "rgba(10, 53, 74, 0.1)"
+      },
+      "elements": [
+        {
+          "id": "header-inner",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "flex_align_items": "center",
+            "min_height": {"unit": "px", "size": 80}
+          },
+          "elements": [
+            {
+              "id": "logo-container",
+              "elType": "widget",
+              "widgetType": "site-logo",
+              "settings": {
+                "width": {"unit": "px", "size": 150},
+                "link_to": "custom",
+                "link": {"url": "#"}
+              }
+            },
+            {
+              "id": "nav-menu",
+              "elType": "widget",
+              "widgetType": "nav-menu",
+              "settings": {
+                "menu": "primary",
+                "layout": "horizontal",
+                "align_items": "center",
+                "pointer": "none",
+                "submenu_icon": "none",
+                "toggle": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_weight": "500",
+                "text_color": "#64748B",
+                "text_color_hover": "#0A354A"
+              }
+            },
+            {
+              "id": "cta-button",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "احجز لقاءك الآن",
+                "link": {"url": "#contact"},
+                "background_color": "#DCFE11",
+                "button_text_color": "#0A354A",
+                "border_radius": {"unit": "px", "size": 12},
+                "typography_typography": "custom",
+                "typography_font_family": "Cairo",
+                "typography_font_weight": "600"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
